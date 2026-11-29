@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-11-29T10:15:07+00:00",
+  "last_run_utc": "2026-11-29T19:11:07+00:00",
   "max_price": 850,
   "sources": {
     "slickdeals": {
@@ -8,7 +8,7 @@
     },
     "dealnews": {
       "status": "ok",
-      "listings": 33
+      "listings": 40
     },
     "dealnews_newegg": {
       "status": "ok",
@@ -20,5 +20,5 @@
   },
   "alerts_sent": 0,
   "canary": "not due",
-  "run_url": "https://github.com/dfischel/laptop-deal-search/actions/runs/46251371095"
+  "run_url": "https://github.com/dfischel/laptop-deal-search/actions/runs/46299439865"
 }
