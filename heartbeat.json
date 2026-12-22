@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-22T16:40:40+00:00",
+  "last_run_utc": "2026-12-22T21:54:02+00:00",
   "max_price": 850,
   "sources": {
     "slickdeals": {
@@ -7,12 +7,14 @@
       "listings": 25
     },
     "dealnews": {
-      "status": "ok",
-      "listings": 25
+      "status": "FAILED",
+      "consecutive_failures": 1,
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.dealnews.com/c39/Computers/Laptops/?rss=1"
     },
     "dealnews_newegg": {
-      "status": "ok",
-      "listings": 20
+      "status": "FAILED",
+      "consecutive_failures": 1,
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.dealnews.com/c39/Computers/s504/Newegg/?rss=1&sort=time"
     },
     "newegg": {
       "status": "disabled"
@@ -20,5 +22,5 @@
   },
   "alerts_sent": 0,
   "canary": "not due",
-  "run_url": "https://github.com/dfischel/laptop-deal-search/actions/runs/51112482788"
+  "run_url": "https://github.com/dfischel/laptop-deal-search/actions/runs/51179613314"
 }

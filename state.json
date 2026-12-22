@@ -9,8 +9,8 @@
     "2026-12-17"
   ],
   "source_failures": {
-    "dealnews": 0,
-    "dealnews_newegg": 0,
+    "dealnews": 1,
+    "dealnews_newegg": 1,
     "slickdeals": 0
   }
 }
