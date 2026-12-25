@@ -1,24 +1,9 @@
 {
-  "last_run_utc": "2026-12-24T23:26:05+00:00",
+  "last_run_utc": "2026-12-25T05:49:39+00:00",
   "max_price": 850,
-  "sources": {
-    "slickdeals": {
-      "status": "ok",
-      "listings": 25
-    },
-    "dealnews": {
-      "status": "ok",
-      "listings": 25
-    },
-    "dealnews_newegg": {
-      "status": "ok",
-      "listings": 20
-    },
-    "newegg": {
-      "status": "disabled"
-    }
-  },
+  "sources": {},
   "alerts_sent": 0,
   "canary": "not due",
-  "run_url": "https://github.com/dfischel/laptop-deal-search/actions/runs/51686043563"
+  "run_url": "https://github.com/dfischel/laptop-deal-search/actions/runs/51734685859",
+  "finished": true
 }

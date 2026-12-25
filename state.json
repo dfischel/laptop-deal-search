@@ -1,6 +1,6 @@
 {
   "alerted": {},
-  "finished": false,
+  "finished": true,
   "last_canary_week": "2026-W52",
   "reminders_sent": [
     "2026-10-18",
